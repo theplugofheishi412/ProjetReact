@@ -1,0 +1,151 @@
+/* FOOTER */
+
+.footer {
+  padding: 2.5rem 4rem 1.5rem;
+  background: #020617;
+  color: #e5e7eb;
+  margin-top: 2rem;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) repeat(3, minmax(0, 1fr));
+  gap: 3rem;
+  margin-bottom: 2rem;
+}
+
+.footer-col h4 {
+  margin: 0 0 0.7rem;
+  font-size: 1rem;
+}
+
+.footer-col a {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: #cbd5f5;
+  font-size: 0.95rem;
+}
+
+.footer-col a:hover {
+  color: #ffffff;
+}
+
+.footer-logo {
+  font-size: 1.6rem;
+  font-weight: 700;
+  width: 150px;
+  margin-bottom: 0.6rem;
+}
+
+.footer-newsletter-block {
+  margin-top: 1.5rem;
+}
+
+.footer-newsletter-label {
+  display: block;
+  font-size: 0.9rem;
+  margin-bottom: 0.4rem;
+}
+
+.footer-small {
+  font-size: 0.8rem;
+  color: #94a3b8;
+  margin-top: 0.4rem;
+}
+
+.newsletter {
+  display: flex;
+  margin-top: 0.2rem;
+  gap: 0.4rem;
+}
+
+.newsletter input {
+    background: transparent;
+    border: none;
+    padding: 15px;
+    color: #fff;
+    flex: 1;
+    outline: none;
+    font-size: 14px;
+}
+
+.newsletter-submit {
+     background: linear-gradient(90deg, #4f46e5, #818cf8);
+    border: none;
+    color: #fff;
+    padding: 0 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.store-badge {
+  display: block;
+  background: #020617;
+  border-radius: 999px;
+  border: 1px solid #1e293b;
+  padding: 0.5rem 1.2rem;
+  font-size: 0.85rem;
+  color: #f9fafb;
+  text-align: left;
+  margin-bottom: 0.6rem;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(30, 64, 175, 0.4);
+  padding-top: 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.86rem;
+  color: #94a3b8;
+  position: relative;
+}
+
+.footer-bottom-right {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.footer-socials span {
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  border: 1px solid #1e293b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-scroll-top {
+  position: fixed;
+  right: 0;
+  left: 1;
+  bottom: 0.6rem;
+  width: 50px;
+  height: 45px;
+  border-radius: 999px;
+  border: none;
+  background: #2563eb;
+  color: #f9fafb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+/*
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--primery);
+    color: var(--text-white);
+    border-radius: 150px;
+    font-size: 25px;
+*/

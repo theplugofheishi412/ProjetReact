@@ -1,12 +1,16 @@
 import appstrorebtn from '../assets/appstorebtn.png'
 import googleplay from '../assets/googleplay.png'
+import LogoAhlaPNG from '../assets/LogoAhlapng.png'
+import './Footer.css'
 
 function Footer() {
   return (
     <footer className="footer">
       <div className="footer-top">
         <div className="footer-col">
-          <div className="footer-logo">Ahla</div>
+          <div className="footer-logo">
+            <a href="#"><img src={LogoAhlaPNG} alt="Ahla Finance Logo" /></a>
+          </div>
           <p>
             Nous créons des expériences digitales innovantes pour les entreprises visionnaires.
           </p>

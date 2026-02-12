@@ -1,6 +1,8 @@
 import PhoneCarousel from './PhoneCarousel.jsx'
 import googleplay from '../assets/googleplay.png'
 import appstorebtn from '../assets/appstorebtn.png'
+import { motion } from 'framer-motion'
+import './Hero.css'
 function Hero() {
   return (
     <section id="accueil" className="hero">

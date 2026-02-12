@@ -1,5 +1,7 @@
-import appscreen from '../assets/appscreen.png'
 import logo from '../assets/logo.png'
+import './Navbar.css'
+import { Link } from 'react-router-dom'
+import Button from './Button.jsx'
 
 function Navbar() {
   return (
@@ -8,13 +10,13 @@ function Navbar() {
         <img className='logo_ahla' src={logo} alt="Logo Ahla " />
       </div>
       <nav className="navbar-center">
-        <a href="#accueil">Accueil</a>
-        <a href="#apropos">À propos</a>
-        <a href="#faq">FAQ</a>
-        <a href="#contact">Contact</a>
+        <Link to="/">Accueil</Link>
+        <Link to="/about">À propos</Link>
+        <Link to="/faq">FAQ</Link>
+        <Link to="/contact">Contact</Link>
       </nav>
       <div className="navbar-right">
-        <button className="btn-outline">Téléchargez</button>
+        <Button> Télécharger </Button>
       </div>
     </header>
   )

@@ -1,0 +1,55 @@
+
+.span {
+    display: inline-block;
+    padding: 0.25rem 0.9rem;
+    border-radius: 999px;
+    background: #e0edff;
+    color: #2563eb;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 0.8rem;
+}
+
+.screens {
+  overflow: hidden;
+  text-align: center;
+}
+
+.screens-scroller {
+  overflow: hidden;
+  margin-top: 1.8rem;
+}
+
+.screens-track {
+  display: flex;
+  gap: 1.4rem;
+  animation: screens-scroll 28s linear infinite;
+}
+
+.screen-card {
+  background: #ffffff;
+  border-radius: 1.1rem;
+  padding: 0.8rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 230px;
+  max-width: 260px;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+}
+
+.screen-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 1rem;
+}
+
+@keyframes screens-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}

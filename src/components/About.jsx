@@ -1,10 +1,19 @@
 import iphonescren from '../assets/iphonescren.png'
 import SCR from '../assets/SCR.png'
 import appscreen from '../assets/appscreen.png'
+import { motion } from 'framer-motion'
+import './About.css'
 
 function About() {
   return (
-    <section id="apropos" className="section about">
+    <motion.section
+      id="apropos"
+      className="section about"
+      initial={{ opacity: 0, y: 60 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.6, ease: 'easeOut' }}
+      viewport={{ once: true, amount: 0.3 }}
+    >
       <div className="about-header">
         <span className="about-pill">À propos de nous</span>
         <h2>
@@ -51,7 +60,7 @@ function About() {
           </div>
         </div>
       </div>
-    </section>
+    </motion.section>
   )
 }
 
