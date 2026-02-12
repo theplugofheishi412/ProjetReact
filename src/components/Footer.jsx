@@ -1,7 +1,7 @@
 import appstrorebtn from '../assets/appstorebtn.png'
 import googleplay from '../assets/googleplay.png'
-import LogoAhlaPNG from '../assets/LogoAhlapng.png'
-import './Footer.css'
+import LogoAhlaPNG from '../assets/LogoAhlaPNG.png'
+import './footer.css'
 
 function Footer() {
   return (
